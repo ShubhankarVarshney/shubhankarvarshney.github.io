@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>प्रेरणा — KavyaRas</title>
+  <link rel="icon" type="image/png" href="favicon-192.png">
+  <meta name="description" content="Shubhankar Varshney — प्रेरणा">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/et-book/3.1.1/et-book.min.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="site-wrapper">
+
+    <!-- Top Navigation -->
+    <header class="topnav">
+      <div class="topnav__inner">
+        <a href="index.html" class="topnav__name">Shubhankar Varshney</a>
+        <nav>
+          <ul class="topnav__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="Shubhankar_Varshney_CV.pdf">CV</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="kavyaras.html" class="active">KavyaRas</a></li>
+            <li><a href="shayari.html">Shayari</a></li>
+          </ul>
+        </nav>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div class="topnav__mobile" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="Shubhankar_Varshney_CV.pdf">CV</a>
+        <a href="hobbies.html">Hobbies</a>
+        <a href="kavyaras.html" class="active">KavyaRas</a>
+        <a href="shayari.html">Shayari</a>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="main-content">
+      <div class="content-area">
+
+        <a href="kavyaras.html" class="poem-back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+          काव्यरस पर वापस
+        </a>
+
+        <div class="poem-reading">
+          <h1 class="hi">प्रेरणा</h1>
+          <div class="poem-accent"></div>
+          <div class="poem-text hi">कभी कुछ किस्से घटते हैं
+कभी किसी का अक्स छटकता है
+कभी किसी की रचना भाती है
+कभी ईश्वरीय प्रसाद बटता है
+कविता में क्या कुछ नहीं लगता
+कभी-कबार ये भी कुछ कम लगता
+प्रेरणा देती है प्रकृति भी समाज , संस्कृति भी
+अब तो रचना ही प्रेरणा देने लगी है
+रचना, अपनी रचना अब बहुत सगी लगने लगी है
+मैं ये हूँ, ये मैं हूँ
+इससे जुदा जब मैं ये नहीं, तो मैं भी मैं ना हूँ
+मेरी रचना ही मेरी सृजन स्त्रोत, साथी, दर्शिनी है
+येही मेरी खुदा, येही मेरी बंदगी है
+जिंदगी कई कहानी सुनाती है कई किस्से देती है
+पर इनसे जुदा मेरी रचनाएं भी हैं प्रेरणा मेरी</div>
+        </div>
+
+      </div>
+
+      <footer class="site-footer">
+        <p>© <span id="year"></span> Shubhankar Varshney</p>
+      </footer>
+    </main>
+
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuToggle.addEventListener('click', () => {
+      mobileMenu.classList.toggle('is-open');
+    });
+  </script>
+</body>
+</html>
