@@ -219,10 +219,6 @@ h1, h2, h3, h4 {
   color: var(--heading);
 }
 
-.topnav__mobile.is-open {
-  display: flex;
-}
-
 /* ---- Main Content ---- */
 .main-content {
   flex: 1;
@@ -770,6 +766,76 @@ h1, h2, h3, h4 {
 }
 
 /* ---- Responsive ---- */
+@media (min-width: 1024px) {
+  :root {
+    --content-max: 1160px;
+  }
+
+  .topnav__inner {
+    max-width: var(--content-max);
+  }
+
+  .home-banner {
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 56px;
+    padding-block: 64px 40px;
+  }
+
+  .home-banner__text {
+    min-width: 0;
+    max-width: 650px;
+  }
+
+  .home-banner__text h1 {
+    font-size: 42px;
+    margin-bottom: 16px;
+  }
+
+  .home-banner__text p {
+    font-size: 18px;
+  }
+
+  .home-banner__photo {
+    width: 248px;
+  }
+
+  #research {
+    padding-top: 16px;
+  }
+
+  #research ul {
+    padding-inline-start: 1.25em;
+  }
+
+  #post-list,
+  #list:has(> .sher-card) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .poem-card,
+  .sher-card {
+    margin-bottom: 0;
+  }
+
+  .sher-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .sher-actions {
+    margin-top: auto;
+  }
+
+  .content-area:has(> .poem-reading) {
+    max-width: 784px;
+  }
+}
+
 @media (max-width: 768px) {
   .topnav__links {
     display: none;
@@ -785,6 +851,10 @@ h1, h2, h3, h4 {
 
   .topnav__mobile {
     padding: 8px 20px 16px;
+  }
+
+  .topnav__mobile.is-open {
+    display: flex;
   }
 
   .page-title {
